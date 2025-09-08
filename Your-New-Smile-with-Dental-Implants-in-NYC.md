@@ -2,13 +2,16 @@ _**Dental implants are a great option to fill an empty tooth. They are a permane
 
 ![alt](https://i.ibb.co/Sw9kTRpH/imgi-22-Sellinger-20.jpg)
 
+
 Do you have gaps in your teeth? Do you wish for a self-assured smile? Dental implants can correct this in the best possible way. They restore your smile to the way it was. They feel just like your natural teeth. A proper **[Dental Implant Program NYC](https://elitesmilenyc.com/dental-implants-new-york-ny/)** can assist you in achieving the smile you desire. It is a contemporary solution that will transform your life.
+
 
 **What Dental Implants Are and How They Work**
 
 Dental implants are not a quick patch job. Dental implants are actually a substitute for a missing tooth. The procedure begins with a small post. This post is titanium. It is inserted into your jawbone. This post serves as a root for a tooth. This is a critical step. With time, the post is a solid part of your jaw. It provides a very good foundation for a new tooth. It maintains your jawbone in good health. It prevents it from shrinking.
 
 Once the post is placed, a crown is added. The crown is designed to resemble your other teeth. It is colored and shaped like them. The new tooth is fitted over the post. The end result is a tooth that feels and looks natural. It allows you to eat, talk, and smile in peace. You do not have to worry about it.
+
 
 **Why You Need an Excellent Specialist in NYC**
 
