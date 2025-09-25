@@ -1,5 +1,5 @@
 <p><strong><em>Having the smile, you desire is a big thing. It can make you feel fantastic. Our staff is ready to assist you in getting started. It will inform you of all your choices. It will assist you along the way to a fantastic smile. Call us today. Let us work to help you achieve that nice smile that you need.</em></strong></p>
-https://gitlab.com/elitesmilenewyork/elite-smile-dental-pllc/-/wikis/uploads/8f96a1afe29dc421cbea1b81bbe6b1cf/imgi_22_Sellinger_20.jpg
+
 <p>&nbsp;</p>
 <p>At<strong> <a href="https://elitesmilenyc.com/cosmetic-dentist-nyc/">Best Cosmetic Dental in NYC</a></strong>, it is thought that all people deserve a smile they adore. It makes it easy to achieve an amazing smile. It provides excellent cosmetic dental services. It even helps you discover a <strong><a href="https://elitesmilenyc.com/">Low Cost Dental Care NYC</a> </strong>that you can afford. This way, you can have a healthier smile without a huge concern about the price tag.</p>
 <p>&nbsp;</p>
